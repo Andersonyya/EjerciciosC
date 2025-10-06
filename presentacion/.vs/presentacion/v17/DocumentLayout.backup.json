@@ -1,0 +1,71 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\User\\source\\repos\\wilsonvisualstudio\\presentacion\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B7B2DE28-EE82-4EE4-81B1-29DEBE437938}|modelo\\modelo.csproj|C:\\Users\\User\\source\\repos\\wilsonvisualstudio\\presentacion\\modelo\\configuracion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B7B2DE28-EE82-4EE4-81B1-29DEBE437938}|modelo\\modelo.csproj|solutionrelative:modelo\\configuracion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7B2DE28-EE82-4EE4-81B1-29DEBE437938}|modelo\\modelo.csproj|C:\\Users\\User\\source\\repos\\wilsonvisualstudio\\presentacion\\modelo\\tipovehicrud.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B7B2DE28-EE82-4EE4-81B1-29DEBE437938}|modelo\\modelo.csproj|solutionrelative:modelo\\tipovehicrud.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E82B9B0-8534-446B-821E-C1EEDF399F96}|presentacion\\presentacion.csproj|c:\\users\\user\\source\\repos\\wilsonvisualstudio\\presentacion\\presentacion\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E82B9B0-8534-446B-821E-C1EEDF399F96}|presentacion\\presentacion.csproj|solutionrelative:presentacion\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\wilsonvisualstudio\\presentacion\\presentacion\\Form1.cs",
+              "RelativeDocumentMoniker": "presentacion\\Form1.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\wilsonvisualstudio\\presentacion\\presentacion\\Form1.cs",
+              "RelativeToolTip": "presentacion\\Form1.cs",
+              "ViewState": "AgIAACsAAAAAAAAAAAAcwDEAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-15T15:58:42.612Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Configuracion.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\wilsonvisualstudio\\presentacion\\modelo\\Configuracion.cs",
+              "RelativeDocumentMoniker": "modelo\\Configuracion.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\wilsonvisualstudio\\presentacion\\modelo\\Configuracion.cs*",
+              "RelativeToolTip": "modelo\\Configuracion.cs*",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAsAAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-15T14:07:13.262Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "TipoVehiCRUD.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\wilsonvisualstudio\\presentacion\\modelo\\TipoVehiCRUD.cs",
+              "RelativeDocumentMoniker": "modelo\\TipoVehiCRUD.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\wilsonvisualstudio\\presentacion\\modelo\\TipoVehiCRUD.cs",
+              "RelativeToolTip": "modelo\\TipoVehiCRUD.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAlwB8AAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-15T14:14:07.808Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

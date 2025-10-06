@@ -1,0 +1,11 @@
+C:\Users\User\source\repos\wilsonvisualstudio\presentacion\controlador\bin\Debug\controlador.dll.config
+C:\Users\User\source\repos\wilsonvisualstudio\presentacion\controlador\bin\Debug\controlador.dll
+C:\Users\User\source\repos\wilsonvisualstudio\presentacion\controlador\bin\Debug\controlador.pdb
+C:\Users\User\source\repos\wilsonvisualstudio\presentacion\controlador\bin\Debug\modelo.dll
+C:\Users\User\source\repos\wilsonvisualstudio\presentacion\controlador\bin\Debug\modelo.pdb
+C:\Users\User\source\repos\wilsonvisualstudio\presentacion\controlador\bin\Debug\modelo.dll.config
+C:\Users\User\source\repos\wilsonvisualstudio\presentacion\controlador\obj\Debug\controlador.csproj.AssemblyReference.cache
+C:\Users\User\source\repos\wilsonvisualstudio\presentacion\controlador\obj\Debug\controlador.csproj.CoreCompileInputs.cache
+C:\Users\User\source\repos\wilsonvisualstudio\presentacion\controlador\obj\Debug\controla.4C616FEF.Up2Date
+C:\Users\User\source\repos\wilsonvisualstudio\presentacion\controlador\obj\Debug\controlador.dll
+C:\Users\User\source\repos\wilsonvisualstudio\presentacion\controlador\obj\Debug\controlador.pdb
